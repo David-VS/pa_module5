@@ -1,8 +1,9 @@
 package be.ehb.webshop;
 
+import java.awt.event.ActionListener;
 import java.math.BigDecimal;
 
-public class Product {
+public class Product implements Comparable<Product> {
 
     private String name;
     private String omschrijving;
@@ -58,5 +59,10 @@ public class Product {
                 ", prijs=" + prijs +
                 ", gekozenCategorie=" + gekozenCategorie +
                 '}';
+    }
+
+    @Override
+    public int compareTo(Product o) {
+        return (int)this.prijs - (int)o.prijs;
     }
 }

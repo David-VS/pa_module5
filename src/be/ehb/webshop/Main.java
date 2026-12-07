@@ -30,5 +30,10 @@ public class Main {
 
         System.out.println(myProduct);
         System.out.println(Arrays.toString(Categorie.values()));
+
+
+        Product[] mandje = {myProduct, mySecondProduct};
+        Arrays.sort(mandje);
+        System.out.println(Arrays.toString(mandje));
     }
 }
